@@ -1,0 +1,14 @@
+DEPTH = 32;
+WIDTH = 10;
+ADDRESS_RADIX = DEC;
+DATA_RADIX    = HEX;
+
+CONTENT
+BEGIN
+0  : 00A;  -- 0 + 10 = 10
+1  : 203;  -- 10 * 3 = 30
+2  : 105;  -- 30 - 5 = 25
+3  : 305;  -- 25 / 5 = 5
+4  : 10A;  -- 5 - 10 = 251
+[5..31] : 000; -- ADD 0 (NOP)
+END;
